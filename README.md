@@ -1,27 +1,56 @@
-# PokedexFrontMayant
+# Pokedex Frontend
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 18.2.21.
+Frontend desarrollado con Angular 17 para la prueba técnica de Pokédex.
 
-## Development server
+## Tecnologías
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Angular 17
+- TypeScript
+- SCSS
+- RxJS
 
-## Code scaffolding
+## Funcionalidades
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+- Listado de Pokémon
+- Registro de Pokémon
+- Edición mediante modal
+- Eliminación mediante modal
+- Filtrado por tipo
+- Diseño responsivo
 
-## Build
+## Requisitos
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+- Node.js 20 o superior
+- Angular CLI
 
-## Running unit tests
+## Instalación
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Instalar dependencias:
 
-## Running end-to-end tests
+```bash
+npm install
+```
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+Ejecutar:
 
-## Further help
+```bash
+ng serve
+```
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+La aplicación estará disponible en:
+
+```
+http://localhost:4200
+```
+
+## Comunicación con el backend
+
+La API debe estar ejecutándose en:
+
+```
+http://localhost:8080
+```
+
+## Autor
+
+Mayant Gorgonio Tolentino
